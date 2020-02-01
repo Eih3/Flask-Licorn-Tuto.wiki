@@ -62,3 +62,15 @@ Lists out all the branches of the project.
 ``` shell
 $ git branch
 ```
+
+### Caching your Github Password in Git terminal
+Bored to always retype Username + Password to Push into remote Github Project ?
+Type this command to cache credentials.
+
+on Linux :
+``` shell
+$ git config --global credential.helper cache
+# Add cache timeout :
+$ git config --global credential.helper 'cache --timeout=3600'
+# Set the cache to timeout after 1 hour (timeout in seconds)
+```
