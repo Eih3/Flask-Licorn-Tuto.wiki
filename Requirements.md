@@ -1,4 +1,4 @@
-## Installing Python Requirements
+## Install Python Requirements
 Remember to activate virtualenv directory or all python requirements will be installed
 into global environment and not only into your project.
 
