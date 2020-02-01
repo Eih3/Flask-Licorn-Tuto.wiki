@@ -70,7 +70,18 @@ Type this command to cache credentials.
 on Linux :
 ``` shell
 $ git config --global credential.helper cache
-# Add cache timeout :
+
 $ git config --global credential.helper 'cache --timeout=3600'
 # Set the cache to timeout after 1 hour (timeout in seconds)
+```
+
+on Mac :
+``` shell
+$ git config --global credential.helper osxkeychain
+# Set git to use the osxkeychain credential helper
+```
+
+on Windows :
+``` shell
+$ git config --global credential.helper wincred
 ```
